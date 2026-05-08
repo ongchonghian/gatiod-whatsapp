@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-automation-server",
+  "version": "2.0.0",
+  "description": "WhatsApp AI bot with a GATIOD-based wiki brain for work injury, occupational disease, and PI% assessment under WICA",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "generate:cross-system-wiki": "python3 scripts/generate_cross_system_wiki.py",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "better-sqlite3": "^11.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "puppeteer": "^24.40.0",
+    "qrcode": "^1.5.3",
+    "socket.io": "^4.7.5",
+    "whatsapp-web.js": "^1.26.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

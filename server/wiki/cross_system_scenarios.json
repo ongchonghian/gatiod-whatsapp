@@ -1,0 +1,750 @@
+{
+  "sourceWorkbook": "gatiod_injury_scenario_catalogue_cross_system_v3.xlsx",
+  "sheet": "Cross-System Scenarios",
+  "phraseCount": 61,
+  "phrases": [
+    {
+      "sourceScenarioId": "XSC-00335",
+      "doctorFacingScenario": "Heavy object strike: Diplopia expected to be reasonably corrected by surgery within central 30 degrees; Complete anosmia due to traumatic olfactory nerve injury.",
+      "system": "central_nervous_system",
+      "side": "Cranial nerve I",
+      "affectedPart": "Olfactory nerve",
+      "description": "Complete anosmia due to traumatic olfactory nerve injury",
+      "normalizedPhrase": "complete anosmia due to traumatic olfactory nerve injury"
+    },
+    {
+      "sourceScenarioId": "XSC-00333",
+      "doctorFacingScenario": "Heavy object strike: Right eye loss of contrast acuity or acuity under glare in addition to visual acuity loss; Minimal equilibrium impairment requiring limitation only in hazardous surroundings, selected value 25%.",
+      "system": "central_nervous_system",
+      "side": "Vestibulocochlear nerve",
+      "affectedPart": "Equilibrium",
+      "description": "Minimal equilibrium impairment requiring limitation only in hazardous surroundings, selected value 25%",
+      "normalizedPhrase": "minimal equilibrium impairment requiring limitation only in hazardous surroundings selected value 25"
+    },
+    {
+      "sourceScenarioId": "XSC-00334",
+      "doctorFacingScenario": "Heavy object strike: Left corneal opacity/scar/decompensation arising from injury; Neurologically linked emotional or behavioural disorder, mild limitation.",
+      "system": "central_nervous_system",
+      "side": "Brain",
+      "affectedPart": "Cerebral function",
+      "description": "Neurologically linked emotional or behavioural disorder, mild limitation",
+      "normalizedPhrase": "neurologically linked emotional or behavioural disorder mild limitation"
+    },
+    {
+      "sourceScenarioId": "XSC-00322",
+      "doctorFacingScenario": "Heavy object strike: Right ulnar nerve lesion below midforearm with combined sensory and motor deficit; Post-traumatic epilepsy preventing driving but allowing other work with restrictions.",
+      "system": "central_nervous_system",
+      "side": "Brain",
+      "affectedPart": "Cerebral function",
+      "description": "Post-traumatic epilepsy preventing driving but allowing other work with restrictions",
+      "normalizedPhrase": "post traumatic epilepsy preventing driving but allowing other work with restrictions"
+    },
+    {
+      "sourceScenarioId": "XSC-00336",
+      "doctorFacingScenario": "Heavy object strike: Left eye best corrected visual acuity 6/18; Severe unilateral facial weakness with inability to control eyelid closure, selected value 15%.",
+      "system": "central_nervous_system",
+      "side": "Cranial nerve VII",
+      "affectedPart": "Facial nerve",
+      "description": "Severe unilateral facial weakness with inability to control eyelid closure, selected value 15%",
+      "normalizedPhrase": "severe unilateral facial weakness with inability to control eyelid closure selected value 15"
+    },
+    {
+      "sourceScenarioId": "XSC-00217",
+      "doctorFacingScenario": "Abdominal blunt trauma: Irreparable biliary tract obstruction with recurrent cholangitis, selected value 40%; Renal dysfunction within the 11-30% impairment class, selected value 20%.",
+      "system": "gastro-digestive",
+      "side": "Biliary tract",
+      "affectedPart": "Biliary tract",
+      "description": "Irreparable biliary tract obstruction with recurrent cholangitis, selected value 40%",
+      "normalizedPhrase": "irreparable biliary tract obstruction with recurrent cholangitis selected value 40"
+    },
+    {
+      "sourceScenarioId": "XSC-00222",
+      "doctorFacingScenario": "Abdominal blunt trauma: Palpable abdominal wall defect with frequent protrusion, selected value 15%; Left knee active flexion limited to 80 degrees.",
+      "system": "gastro-digestive",
+      "side": "Abdominal wall",
+      "affectedPart": "Abdominal wall",
+      "description": "Palpable abdominal wall defect with frequent protrusion, selected value 15%",
+      "normalizedPhrase": "palpable abdominal wall defect with frequent protrusion selected value 15"
+    },
+    {
+      "sourceScenarioId": "XSC-00224",
+      "doctorFacingScenario": "Abdominal blunt trauma: Palpable abdominal wall defect with slight protrusion, selected value 5%; Right sciatic nerve lesion with combined sensory and motor deficit.",
+      "system": "gastro-digestive",
+      "side": "Abdominal wall",
+      "affectedPart": "Abdominal wall",
+      "description": "Palpable abdominal wall defect with slight protrusion, selected value 5%",
+      "normalizedPhrase": "palpable abdominal wall defect with slight protrusion selected value 5"
+    },
+    {
+      "sourceScenarioId": "XSC-00225",
+      "doctorFacingScenario": "Abdominal blunt trauma: Persistent irreducible or irreparable abdominal wall hernia, selected value 30%; Severe post-traumatic right knee osteoarthritis.",
+      "system": "gastro-digestive",
+      "side": "Abdominal wall",
+      "affectedPart": "Abdominal wall",
+      "description": "Persistent irreducible or irreparable abdominal wall hernia, selected value 30%",
+      "normalizedPhrase": "persistent irreducible or irreparable abdominal wall hernia selected value 30"
+    },
+    {
+      "sourceScenarioId": "XSC-00216",
+      "doctorFacingScenario": "Abdominal blunt trauma: Recurrent biliary tract impairment, selected value 20%; Renal dysfunction within the 11-30% impairment class, selected value 20%.",
+      "system": "gastro-digestive",
+      "side": "Biliary tract",
+      "affectedPart": "Biliary tract",
+      "description": "Recurrent biliary tract impairment, selected value 20%",
+      "normalizedPhrase": "recurrent biliary tract impairment selected value 20"
+    },
+    {
+      "sourceScenarioId": "XSC-00358",
+      "doctorFacingScenario": "Scaffold collapse: Loss of right 4th toe - three phalanges; Bilateral blast-related hearing loss; left AHL 90 dB and right AHL 60 dB.",
+      "system": "hearing",
+      "side": "Bilateral",
+      "affectedPart": "Both ears",
+      "description": "Bilateral blast-related hearing loss; left AHL 90 dB and right AHL 60 dB",
+      "normalizedPhrase": "bilateral blast related hearing loss left ahl 90 db and right ahl 60 db"
+    },
+    {
+      "sourceScenarioId": "XSC-00346",
+      "doctorFacingScenario": "Scaffold collapse: Cervical spinal cord injury without fracture/dislocation with ASIA D motor deficit; Left ear sudden hearing loss after accident; AHL 50 dB.",
+      "system": "hearing",
+      "side": "Left",
+      "affectedPart": "Left ear",
+      "description": "Left ear sudden hearing loss after accident; AHL 50 dB",
+      "normalizedPhrase": "left ear sudden hearing loss after accident ahl 50 db"
+    },
+    {
+      "sourceScenarioId": "XSC-00360",
+      "doctorFacingScenario": "Scaffold collapse: Left ankle intra-articular fracture with displacement; Left ear sudden hearing loss after accident; AHL 75 dB.",
+      "system": "hearing",
+      "side": "Left",
+      "affectedPart": "Left ear",
+      "description": "Left ear sudden hearing loss after accident; AHL 75 dB",
+      "normalizedPhrase": "left ear sudden hearing loss after accident ahl 75 db"
+    },
+    {
+      "sourceScenarioId": "XSC-00359",
+      "doctorFacingScenario": "Scaffold collapse: Left lower-limb length discrepancy of 2.5 cm; Right ear sudden hearing loss after accident; AHL 60 dB.",
+      "system": "hearing",
+      "side": "Right",
+      "affectedPart": "Right ear",
+      "description": "Right ear sudden hearing loss after accident; AHL 60 dB",
+      "normalizedPhrase": "right ear sudden hearing loss after accident ahl 60 db"
+    },
+    {
+      "sourceScenarioId": "XSC-00357",
+      "doctorFacingScenario": "Scaffold collapse: Left knee active flexion limited to 80 degrees; Right ear sudden hearing loss after accident; AHL 90 dB.",
+      "system": "hearing",
+      "side": "Right",
+      "affectedPart": "Right ear",
+      "description": "Right ear sudden hearing loss after accident; AHL 90 dB",
+      "normalizedPhrase": "right ear sudden hearing loss after accident ahl 90 db"
+    },
+    {
+      "sourceScenarioId": "XSC-00360",
+      "doctorFacingScenario": "Scaffold collapse: Left ankle intra-articular fracture with displacement; Left ear sudden hearing loss after accident; AHL 75 dB.",
+      "system": "lower_limb",
+      "side": "Left",
+      "affectedPart": "Ankle",
+      "description": "Left ankle intra-articular fracture with displacement",
+      "normalizedPhrase": "left ankle intra articular fracture with displacement"
+    },
+    {
+      "sourceScenarioId": "XSC-00356",
+      "doctorFacingScenario": "Scaffold collapse: Left common peroneal nerve lesion with combined sensory and motor deficit; Moderate work-related left carpal tunnel syndrome.",
+      "system": "lower_limb",
+      "side": "Left",
+      "affectedPart": "Common peroneal nerve",
+      "description": "Left common peroneal nerve lesion with combined sensory and motor deficit",
+      "normalizedPhrase": "left common peroneal nerve lesion with combined sensory and motor deficit"
+    },
+    {
+      "sourceScenarioId": "XSC-00357",
+      "doctorFacingScenario": "Scaffold collapse: Left knee active flexion limited to 80 degrees; Right ear sudden hearing loss after accident; AHL 90 dB.",
+      "system": "lower_limb",
+      "side": "Left",
+      "affectedPart": "Knee",
+      "description": "Left knee active flexion limited to 80 degrees",
+      "normalizedPhrase": "left knee active flexion limited to 80 degrees"
+    },
+    {
+      "sourceScenarioId": "XSC-00359",
+      "doctorFacingScenario": "Scaffold collapse: Left lower-limb length discrepancy of 2.5 cm; Right ear sudden hearing loss after accident; AHL 60 dB.",
+      "system": "lower_limb",
+      "side": "Left",
+      "affectedPart": "Lower limb",
+      "description": "Left lower-limb length discrepancy of 2.5 cm",
+      "normalizedPhrase": "left lower limb length discrepancy of 2 5 cm"
+    },
+    {
+      "sourceScenarioId": "XSC-00331",
+      "doctorFacingScenario": "Heavy object strike: Loss of left great toe - both phalanges; Severe unilateral facial weakness with inability to control eyelid closure, selected value 15%.",
+      "system": "lower_limb",
+      "side": "Left",
+      "affectedPart": "Great toe - both phalanges",
+      "description": "Loss of left great toe - both phalanges",
+      "normalizedPhrase": "loss of left great toe both phalanges"
+    },
+    {
+      "sourceScenarioId": "XSC-00332",
+      "doctorFacingScenario": "Heavy object strike: Loss of left leg below knee; Complete anosmia due to traumatic olfactory nerve injury.",
+      "system": "lower_limb",
+      "side": "Left",
+      "affectedPart": "Leg below knee",
+      "description": "Loss of left leg below knee",
+      "normalizedPhrase": "loss of left leg below knee"
+    },
+    {
+      "sourceScenarioId": "XSC-00358",
+      "doctorFacingScenario": "Scaffold collapse: Loss of right 4th toe - three phalanges; Bilateral blast-related hearing loss; left AHL 90 dB and right AHL 60 dB.",
+      "system": "lower_limb",
+      "side": "Right",
+      "affectedPart": "4th toe - three phalanges",
+      "description": "Loss of right 4th toe - three phalanges",
+      "normalizedPhrase": "loss of right 4th toe three phalanges"
+    },
+    {
+      "sourceScenarioId": "XSC-00355",
+      "doctorFacingScenario": "Scaffold collapse: Loss of right foot (Syme); Right humeral shaft fracture healed with severe angulation.",
+      "system": "lower_limb",
+      "side": "Right",
+      "affectedPart": "Foot (Syme)",
+      "description": "Loss of right foot (Syme)",
+      "normalizedPhrase": "loss of right foot syme"
+    },
+    {
+      "sourceScenarioId": "XSC-00338",
+      "doctorFacingScenario": "Scaffold collapse: Cervical compression/burst fracture >25% height loss with residual pain; Moderate right anterior cruciate ligament laxity.",
+      "system": "lower_limb",
+      "side": "Right",
+      "affectedPart": "Knee - ACL",
+      "description": "Moderate right anterior cruciate ligament laxity",
+      "normalizedPhrase": "moderate right anterior cruciate ligament laxity"
+    },
+    {
+      "sourceScenarioId": "XSC-00353",
+      "doctorFacingScenario": "Scaffold collapse: Right femoral neck/head fracture with avascular necrosis; Right humeral shaft fracture healed with severe angulation.",
+      "system": "lower_limb",
+      "side": "Right",
+      "affectedPart": "Femoral head/neck",
+      "description": "Right femoral neck/head fracture with avascular necrosis",
+      "normalizedPhrase": "right femoral neck head fracture with avascular necrosis"
+    },
+    {
+      "sourceScenarioId": "XSC-00313",
+      "doctorFacingScenario": "Heavy object strike: Loss of left thumb - one phalanx; Right sciatic nerve lesion with combined sensory and motor deficit.",
+      "system": "lower_limb",
+      "side": "Right",
+      "affectedPart": "Sciatic nerve",
+      "description": "Right sciatic nerve lesion with combined sensory and motor deficit",
+      "normalizedPhrase": "right sciatic nerve lesion with combined sensory and motor deficit"
+    },
+    {
+      "sourceScenarioId": "XSC-00314",
+      "doctorFacingScenario": "Heavy object strike: Right humeral shaft fracture healed with severe angulation; Severe post-traumatic right knee osteoarthritis.",
+      "system": "lower_limb",
+      "side": "Right",
+      "affectedPart": "Knee",
+      "description": "Severe post-traumatic right knee osteoarthritis",
+      "normalizedPhrase": "severe post traumatic right knee osteoarthritis"
+    },
+    {
+      "sourceScenarioId": "XSC-00294",
+      "doctorFacingScenario": "Confined-space toxic exposure: Renal dysfunction within the 11-30% impairment class, selected value 20%; Left corneal opacity/scar/decompensation arising from injury.",
+      "system": "renal",
+      "side": "Systemic",
+      "affectedPart": "Kidney",
+      "description": "Renal dysfunction within the 11-30% impairment class, selected value 20%",
+      "normalizedPhrase": "renal dysfunction within the 11 30 impairment class selected value 20"
+    },
+    {
+      "sourceScenarioId": "XSC-00296",
+      "doctorFacingScenario": "Confined-space toxic exposure: Renal dysfunction within the 31-60% impairment class, selected value 45%; Right eye loss of contrast acuity or acuity under glare in addition to visual acuity loss.",
+      "system": "renal",
+      "side": "Systemic",
+      "affectedPart": "Kidney",
+      "description": "Renal dysfunction within the 31-60% impairment class, selected value 45%",
+      "normalizedPhrase": "renal dysfunction within the 31 60 impairment class selected value 45"
+    },
+    {
+      "sourceScenarioId": "XSC-00287",
+      "doctorFacingScenario": "Confined-space toxic exposure: Minimal equilibrium impairment requiring limitation only in hazardous surroundings, selected value 25%; Solitary kidney following work-related renal trauma.",
+      "system": "renal",
+      "side": "Systemic",
+      "affectedPart": "Kidney",
+      "description": "Solitary kidney following work-related renal trauma",
+      "normalizedPhrase": "solitary kidney following work related renal trauma"
+    },
+    {
+      "sourceScenarioId": "XSC-00284",
+      "doctorFacingScenario": "Confined-space toxic exposure: Mild respiratory impairment based on pulmonary function class; Left corneal opacity/scar/decompensation arising from injury.",
+      "system": "respiratory",
+      "side": "Systemic",
+      "affectedPart": "Lungs",
+      "description": "Mild respiratory impairment based on pulmonary function class",
+      "normalizedPhrase": "mild respiratory impairment based on pulmonary function class"
+    },
+    {
+      "sourceScenarioId": "XSC-00196",
+      "doctorFacingScenario": "Chemical splash / inhalational exposure: Moderate respiratory impairment based on pulmonary function class; Renal dysfunction within the 11-30% impairment class, selected value 20%.",
+      "system": "respiratory",
+      "side": "Systemic",
+      "affectedPart": "Lungs",
+      "description": "Moderate respiratory impairment based on pulmonary function class",
+      "normalizedPhrase": "moderate respiratory impairment based on pulmonary function class"
+    },
+    {
+      "sourceScenarioId": "XSC-00280",
+      "doctorFacingScenario": "Confined-space toxic exposure: Occupational asthma controlled with bronchodilators only; Renal dysfunction within the 11-30% impairment class, selected value 20%.",
+      "system": "respiratory",
+      "side": "Systemic",
+      "affectedPart": "Bronchi",
+      "description": "Occupational asthma controlled with bronchodilators only",
+      "normalizedPhrase": "occupational asthma controlled with bronchodilators only"
+    },
+    {
+      "sourceScenarioId": "XSC-00285",
+      "doctorFacingScenario": "Confined-space toxic exposure: Occupational asthma requiring high-dose inhaled steroids or inhaled combination therapy; Left corneal opacity/scar/decompensation arising from injury.",
+      "system": "respiratory",
+      "side": "Systemic",
+      "affectedPart": "Bronchi",
+      "description": "Occupational asthma requiring high-dose inhaled steroids or inhaled combination therapy",
+      "normalizedPhrase": "occupational asthma requiring high dose inhaled steroids or inhaled combination therapy"
+    },
+    {
+      "sourceScenarioId": "XSC-00277",
+      "doctorFacingScenario": "Confined-space toxic exposure: Occupational asthma requiring low-dose inhaled steroids; Neurologically linked emotional or behavioural disorder, mild limitation.",
+      "system": "respiratory",
+      "side": "Systemic",
+      "affectedPart": "Bronchi",
+      "description": "Occupational asthma requiring low-dose inhaled steroids",
+      "normalizedPhrase": "occupational asthma requiring low dose inhaled steroids"
+    },
+    {
+      "sourceScenarioId": "XSC-00283",
+      "doctorFacingScenario": "Confined-space toxic exposure: Occupational asthma requiring oral steroids; Diplopia expected to be reasonably corrected by surgery within central 30 degrees.",
+      "system": "respiratory",
+      "side": "Systemic",
+      "affectedPart": "Bronchi",
+      "description": "Occupational asthma requiring oral steroids",
+      "normalizedPhrase": "occupational asthma requiring oral steroids"
+    },
+    {
+      "sourceScenarioId": "XSC-00338",
+      "doctorFacingScenario": "Scaffold collapse: Cervical compression/burst fracture >25% height loss with residual pain; Moderate right anterior cruciate ligament laxity.",
+      "system": "spine",
+      "side": "Cervical",
+      "affectedPart": "Cervical spine",
+      "description": "Cervical compression/burst fracture >25% height loss with residual pain",
+      "normalizedPhrase": "cervical compression burst fracture 25 height loss with residual pain"
+    },
+    {
+      "sourceScenarioId": "XSC-00339",
+      "doctorFacingScenario": "Scaffold collapse: Cervical prolapsed intervertebral disc with persistent pain, restricted motion and sensory deficit; Left lower-limb length discrepancy of 2.5 cm.",
+      "system": "spine",
+      "side": "Cervical",
+      "affectedPart": "Cervical disc",
+      "description": "Cervical prolapsed intervertebral disc with persistent pain, restricted motion and sensory deficit",
+      "normalizedPhrase": "cervical prolapsed intervertebral disc with persistent pain restricted motion and sensory deficit"
+    },
+    {
+      "sourceScenarioId": "XSC-00350",
+      "doctorFacingScenario": "Scaffold collapse: Cervical spinal cord injury without fracture/dislocation with ASIA D motor deficit; Left eye best corrected visual acuity 6/18.",
+      "system": "spine",
+      "side": "Cervical",
+      "affectedPart": "Cervical cord",
+      "description": "Cervical spinal cord injury without fracture/dislocation with ASIA D motor deficit",
+      "normalizedPhrase": "cervical spinal cord injury without fracture dislocation with asia d motor deficit"
+    },
+    {
+      "sourceScenarioId": "XSC-00311",
+      "doctorFacingScenario": "Heavy object strike: Lumbo-sacral fracture with paraparesis/tetraparesis, ASIA D; Minimal equilibrium impairment requiring limitation only in hazardous surroundings, selected value 25%.",
+      "system": "spine",
+      "side": "Lumbo-sacral",
+      "affectedPart": "Lumbo-sacral spine",
+      "description": "Lumbo-sacral fracture with paraparesis/tetraparesis, ASIA D",
+      "normalizedPhrase": "lumbo sacral fracture with paraparesis tetraparesis asia d"
+    },
+    {
+      "sourceScenarioId": "XSC-00352",
+      "doctorFacingScenario": "Scaffold collapse: Lumbo-sacral prolapsed intervertebral disc with persistent pain, restricted motion and motor deficit; Left eye best corrected visual acuity 6/18.",
+      "system": "spine",
+      "side": "Lumbo-sacral",
+      "affectedPart": "Lumbo-sacral disc",
+      "description": "Lumbo-sacral prolapsed intervertebral disc with persistent pain, restricted motion and motor deficit",
+      "normalizedPhrase": "lumbo sacral prolapsed intervertebral disc with persistent pain restricted motion and motor deficit"
+    },
+    {
+      "sourceScenarioId": "XSC-00347",
+      "doctorFacingScenario": "Scaffold collapse: Residual spinal pain attributable to injury with normal MRI; Right ear sudden hearing loss after accident; AHL 60 dB.",
+      "system": "spine",
+      "side": "Spine",
+      "affectedPart": "Whole spine",
+      "description": "Residual spinal pain attributable to injury with normal MRI",
+      "normalizedPhrase": "residual spinal pain attributable to injury with normal mri"
+    },
+    {
+      "sourceScenarioId": "XSC-00351",
+      "doctorFacingScenario": "Scaffold collapse: Thoraco-lumbar compression/burst fracture <25% height loss with residual pain; Diplopia expected to be reasonably corrected by surgery within central 30 degrees.",
+      "system": "spine",
+      "side": "Thoraco-lumbar",
+      "affectedPart": "Thoraco-lumbar spine",
+      "description": "Thoraco-lumbar compression/burst fracture <25% height loss with residual pain",
+      "normalizedPhrase": "thoraco lumbar compression burst fracture 25 height loss with residual pain"
+    },
+    {
+      "sourceScenarioId": "XSC-00254",
+      "doctorFacingScenario": "Electrical injury with fall: Left median nerve lesion above midforearm with combined sensory and motor deficit; Severe post-traumatic right knee osteoarthritis.",
+      "system": "upper_limb",
+      "side": "Left",
+      "affectedPart": "Median nerve above midforearm",
+      "description": "Left median nerve lesion above midforearm with combined sensory and motor deficit",
+      "normalizedPhrase": "left median nerve lesion above midforearm with combined sensory and motor deficit"
+    },
+    {
+      "sourceScenarioId": "XSC-00317",
+      "doctorFacingScenario": "Heavy object strike: Left shoulder active flexion limited to 90 degrees; Right eye loss of contrast acuity or acuity under glare in addition to visual acuity loss.",
+      "system": "upper_limb",
+      "side": "Left",
+      "affectedPart": "Shoulder",
+      "description": "Left shoulder active flexion limited to 90 degrees",
+      "normalizedPhrase": "left shoulder active flexion limited to 90 degrees"
+    },
+    {
+      "sourceScenarioId": "XSC-00324",
+      "doctorFacingScenario": "Heavy object strike: Loss of left index finger - three phalanges; Neurologically linked emotional or behavioural disorder, mild limitation.",
+      "system": "upper_limb",
+      "side": "Left",
+      "affectedPart": "Index finger - three phalanges",
+      "description": "Loss of left index finger - three phalanges",
+      "normalizedPhrase": "loss of left index finger three phalanges"
+    },
+    {
+      "sourceScenarioId": "XSC-00316",
+      "doctorFacingScenario": "Heavy object strike: Loss of left thumb - one phalanx; Loss of left leg below knee.",
+      "system": "upper_limb",
+      "side": "Left",
+      "affectedPart": "Thumb - one phalanx",
+      "description": "Loss of left thumb - one phalanx",
+      "normalizedPhrase": "loss of left thumb one phalanx"
+    },
+    {
+      "sourceScenarioId": "XSC-00343",
+      "doctorFacingScenario": "Scaffold collapse: Cervical spinal cord injury without fracture/dislocation with ASIA D motor deficit; Loss of right middle finger - two phalanges.",
+      "system": "upper_limb",
+      "side": "Right",
+      "affectedPart": "Middle finger - two phalanges",
+      "description": "Loss of right middle finger - two phalanges",
+      "normalizedPhrase": "loss of right middle finger two phalanges"
+    },
+    {
+      "sourceScenarioId": "XSC-00354",
+      "doctorFacingScenario": "Scaffold collapse: Left ankle intra-articular fracture with displacement; Loss of right thumb - both phalanges.",
+      "system": "upper_limb",
+      "side": "Right",
+      "affectedPart": "Thumb - both phalanges",
+      "description": "Loss of right thumb - both phalanges",
+      "normalizedPhrase": "loss of right thumb both phalanges"
+    },
+    {
+      "sourceScenarioId": "XSC-00356",
+      "doctorFacingScenario": "Scaffold collapse: Left common peroneal nerve lesion with combined sensory and motor deficit; Moderate work-related left carpal tunnel syndrome.",
+      "system": "upper_limb",
+      "side": "Left",
+      "affectedPart": "Median nerve at wrist",
+      "description": "Moderate work-related left carpal tunnel syndrome",
+      "normalizedPhrase": "moderate work related left carpal tunnel syndrome"
+    },
+    {
+      "sourceScenarioId": "XSC-00355",
+      "doctorFacingScenario": "Scaffold collapse: Loss of right foot (Syme); Right humeral shaft fracture healed with severe angulation.",
+      "system": "upper_limb",
+      "side": "Right",
+      "affectedPart": "Humeral shaft",
+      "description": "Right humeral shaft fracture healed with severe angulation",
+      "normalizedPhrase": "right humeral shaft fracture healed with severe angulation"
+    },
+    {
+      "sourceScenarioId": "XSC-00315",
+      "doctorFacingScenario": "Heavy object strike: Right shoulder active abduction limited to 80 degrees; Loss of right 4th toe - three phalanges.",
+      "system": "upper_limb",
+      "side": "Right",
+      "affectedPart": "Shoulder",
+      "description": "Right shoulder active abduction limited to 80 degrees",
+      "normalizedPhrase": "right shoulder active abduction limited to 80 degrees"
+    },
+    {
+      "sourceScenarioId": "XSC-00322",
+      "doctorFacingScenario": "Heavy object strike: Right ulnar nerve lesion below midforearm with combined sensory and motor deficit; Post-traumatic epilepsy preventing driving but allowing other work with restrictions.",
+      "system": "upper_limb",
+      "side": "Right",
+      "affectedPart": "Ulnar nerve below midforearm",
+      "description": "Right ulnar nerve lesion below midforearm with combined sensory and motor deficit",
+      "normalizedPhrase": "right ulnar nerve lesion below midforearm with combined sensory and motor deficit"
+    },
+    {
+      "sourceScenarioId": "XSC-00320",
+      "doctorFacingScenario": "Heavy object strike: Right wrist ankylosed in 20 degrees ulnar deviation; Diplopia expected to be reasonably corrected by surgery within central 30 degrees.",
+      "system": "upper_limb",
+      "side": "Right",
+      "affectedPart": "Wrist",
+      "description": "Right wrist ankylosed in 20 degrees ulnar deviation",
+      "normalizedPhrase": "right wrist ankylosed in 20 degrees ulnar deviation"
+    },
+    {
+      "sourceScenarioId": "XSC-00321",
+      "doctorFacingScenario": "Heavy object strike: Symptomatic left rotator cuff tear; Post-traumatic epilepsy preventing driving but allowing other work with restrictions.",
+      "system": "upper_limb",
+      "side": "Left",
+      "affectedPart": "Shoulder - rotator cuff",
+      "description": "Symptomatic left rotator cuff tear",
+      "normalizedPhrase": "symptomatic left rotator cuff tear"
+    },
+    {
+      "sourceScenarioId": "XSC-00351",
+      "doctorFacingScenario": "Scaffold collapse: Thoraco-lumbar compression/burst fracture <25% height loss with residual pain; Diplopia expected to be reasonably corrected by surgery within central 30 degrees.",
+      "system": "visual",
+      "side": "Bilateral",
+      "affectedPart": "Both eyes",
+      "description": "Diplopia expected to be reasonably corrected by surgery within central 30 degrees",
+      "normalizedPhrase": "diplopia expected to be reasonably corrected by surgery within central 30 degrees"
+    },
+    {
+      "sourceScenarioId": "XSC-00334",
+      "doctorFacingScenario": "Heavy object strike: Left corneal opacity/scar/decompensation arising from injury; Neurologically linked emotional or behavioural disorder, mild limitation.",
+      "system": "visual",
+      "side": "Left",
+      "affectedPart": "Left cornea",
+      "description": "Left corneal opacity/scar/decompensation arising from injury",
+      "normalizedPhrase": "left corneal opacity scar decompensation arising from injury"
+    },
+    {
+      "sourceScenarioId": "XSC-00352",
+      "doctorFacingScenario": "Scaffold collapse: Lumbo-sacral prolapsed intervertebral disc with persistent pain, restricted motion and motor deficit; Left eye best corrected visual acuity 6/18.",
+      "system": "visual",
+      "side": "Left",
+      "affectedPart": "Left eye",
+      "description": "Left eye best corrected visual acuity 6/18",
+      "normalizedPhrase": "left eye best corrected visual acuity 6 18"
+    },
+    {
+      "sourceScenarioId": "XSC-00327",
+      "doctorFacingScenario": "Heavy object strike: Loss of left great toe - both phalanges; Legal blindness in left eye, best corrected visual acuity <6/60.",
+      "system": "visual",
+      "side": "Left",
+      "affectedPart": "Left eye",
+      "description": "Legal blindness in left eye, best corrected visual acuity <6/60",
+      "normalizedPhrase": "legal blindness in left eye best corrected visual acuity 6 60"
+    },
+    {
+      "sourceScenarioId": "XSC-00349",
+      "doctorFacingScenario": "Scaffold collapse: Cervical spinal cord injury without fracture/dislocation with ASIA D motor deficit; Right eye loss of contrast acuity or acuity under glare in addition to visual acuity loss.",
+      "system": "visual",
+      "side": "Right",
+      "affectedPart": "Right eye",
+      "description": "Right eye loss of contrast acuity or acuity under glare in addition to visual acuity loss",
+      "normalizedPhrase": "right eye loss of contrast acuity or acuity under glare in addition to visual acuity loss"
+    },
+    {
+      "sourceScenarioId": "XSC-00308",
+      "doctorFacingScenario": "Heavy object strike: Thoraco-lumbar compression/burst fracture <25% height loss with residual pain; Right eye visual acuity 6/60.",
+      "system": "visual",
+      "side": "Right",
+      "affectedPart": "Right eye",
+      "description": "Right eye visual acuity 6/60",
+      "normalizedPhrase": "right eye visual acuity 6 60"
+    }
+  ],
+  "systemPairs": [
+    {
+      "pair": "Spine + Lower limb",
+      "count": 20
+    },
+    {
+      "pair": "Spine + Visual",
+      "count": 20
+    },
+    {
+      "pair": "Lower limb + Central nervous system",
+      "count": 19
+    },
+    {
+      "pair": "Upper limb + Central nervous system",
+      "count": 19
+    },
+    {
+      "pair": "Spine + Upper limb",
+      "count": 16
+    },
+    {
+      "pair": "Spine + Central nervous system",
+      "count": 16
+    },
+    {
+      "pair": "Lower limb + Visual",
+      "count": 16
+    },
+    {
+      "pair": "Upper limb + Lower limb",
+      "count": 16
+    },
+    {
+      "pair": "Upper limb + Visual",
+      "count": 15
+    },
+    {
+      "pair": "Central nervous system + Visual",
+      "count": 15
+    },
+    {
+      "pair": "Lower limb + Upper limb",
+      "count": 12
+    },
+    {
+      "pair": "Visual + Central nervous system",
+      "count": 11
+    },
+    {
+      "pair": "Upper limb + Spine",
+      "count": 8
+    },
+    {
+      "pair": "Lower limb + Spine",
+      "count": 8
+    },
+    {
+      "pair": "Spine + Hearing",
+      "count": 8
+    },
+    {
+      "pair": "Lower limb + Hearing",
+      "count": 8
+    },
+    {
+      "pair": "Visual + Respiratory",
+      "count": 8
+    },
+    {
+      "pair": "Respiratory + Central nervous system",
+      "count": 8
+    },
+    {
+      "pair": "Respiratory + Renal",
+      "count": 7
+    },
+    {
+      "pair": "Gastro-digestive + Renal",
+      "count": 7
+    },
+    {
+      "pair": "Upper limb + Hearing",
+      "count": 4
+    },
+    {
+      "pair": "Hearing + Visual",
+      "count": 4
+    },
+    {
+      "pair": "Hearing + Upper limb",
+      "count": 4
+    },
+    {
+      "pair": "Hearing + Lower limb",
+      "count": 4
+    },
+    {
+      "pair": "Visual + Upper limb",
+      "count": 4
+    },
+    {
+      "pair": "Visual + Lower limb",
+      "count": 4
+    },
+    {
+      "pair": "Upper limb + Respiratory",
+      "count": 4
+    },
+    {
+      "pair": "Lower limb + Respiratory",
+      "count": 4
+    },
+    {
+      "pair": "Central nervous system + Respiratory",
+      "count": 4
+    },
+    {
+      "pair": "Visual + Gastro-digestive",
+      "count": 4
+    },
+    {
+      "pair": "Respiratory + Gastro-digestive",
+      "count": 4
+    },
+    {
+      "pair": "Gastro-digestive + Central nervous system",
+      "count": 4
+    },
+    {
+      "pair": "Renal + Central nervous system",
+      "count": 4
+    },
+    {
+      "pair": "Gastro-digestive + Spine",
+      "count": 4
+    },
+    {
+      "pair": "Gastro-digestive + Lower limb",
+      "count": 4
+    },
+    {
+      "pair": "Renal + Lower limb",
+      "count": 4
+    },
+    {
+      "pair": "Central nervous system + Spine",
+      "count": 4
+    },
+    {
+      "pair": "Respiratory + Visual",
+      "count": 4
+    },
+    {
+      "pair": "Renal + Visual",
+      "count": 4
+    },
+    {
+      "pair": "Central nervous system + Hearing",
+      "count": 3
+    },
+    {
+      "pair": "Visual + Hearing",
+      "count": 3
+    },
+    {
+      "pair": "Hearing + Central nervous system",
+      "count": 3
+    },
+    {
+      "pair": "Hearing + Respiratory",
+      "count": 3
+    },
+    {
+      "pair": "Visual + Renal",
+      "count": 3
+    },
+    {
+      "pair": "Renal + Spine",
+      "count": 3
+    },
+    {
+      "pair": "Central nervous system + Upper limb",
+      "count": 3
+    },
+    {
+      "pair": "Central nervous system + Lower limb",
+      "count": 3
+    },
+    {
+      "pair": "Central nervous system + Renal",
+      "count": 3
+    }
+  ]
+}
